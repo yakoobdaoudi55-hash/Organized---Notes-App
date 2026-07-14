@@ -12,7 +12,6 @@ The application allows users to create, save, view, and delete personal notes th
 - 💾 Automatically save notes locally.
 - 📂 Load previous notes when the application starts.
 - 🗑️ Delete unwanted notes.
-- 🖼️ Support for adding images to notes.
 - 🎨 Clean and simple user interface.
 - 🔤 Arabic-friendly font support.
 
