@@ -2,6 +2,15 @@
 ![Game Screenshot](shot3.png)
 
 
+
+
+
+![Game Screenshot](shot3.png)
+
+
+
+
+
 Organized is a simple and elegant desktop notes application built with Python and Tkinter.
 
 The application allows users to create, save, view, and delete personal notes through an easy-to-use graphical interface. Notes are stored locally in a JSON file, allowing them to remain available after closing and reopening the application.
