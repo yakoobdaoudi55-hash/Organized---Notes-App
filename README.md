@@ -5,7 +5,7 @@
 
 
 
-![Game Screenshot](shot3.png)
+![Game Screenshot](shot4.png)
 
 
 
